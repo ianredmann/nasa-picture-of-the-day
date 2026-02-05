@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nasa Picture of the Day</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Strait&display=swap" rel="stylesheet">
+    <script src="nasaapi.js"></script>
+</head>
+<body>
+    <div class="search">
+        <h1>NASA Picture of the Day</h1>
+        <input type="text" id="dateSearch" placeholder="Enter a date: YY-MM-DD">
+        <button id="submit">Search</button>
+        <div id="box">
+            <div id="body" class="hidden">
+        <img id="spacePic" src="" alt="">
+        <p id="description"></p>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
