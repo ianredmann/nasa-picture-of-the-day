@@ -82,16 +82,6 @@ nasa-picture-of-the-day/
 - Support for video content (some APOD entries are videos)
 - Save favorite images
 - Share functionality for social media
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## Acknowledgments
-
-- NASA for providing the amazing APOD API
-- All the astronomers and space photographers whose work is featured
-
 ## Contact
 
 Feel free to reach out if you have any questions or suggestions!
